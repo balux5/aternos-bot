@@ -10,7 +10,7 @@ function startBot() {
   const bot = mineflayer.createBot({
     host: 'balux1818.aternos.me',
     username: 'player2317',
-    version: false
+    version: '26.2'
   });
 
   bot.on('spawn', () => {
