@@ -13,9 +13,9 @@ function startBot() {
   isConnecting = true;
 
   const bot = mineflayer.createBot({
-    host: 'serverin_adi.aternos.me',
-    username: 'AFK_Bot_247',
-    version: '1.21.4' // Öz serverinin dəqiq versiyasını yaz
+    host: 'balux1818.aternos.me:53817',
+    username: 'player4561',
+    version: '26.2' // Öz serverinin dəqiq versiyasını yaz
   });
 
   bot.on('login', () => {
