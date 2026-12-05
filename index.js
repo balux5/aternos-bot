@@ -8,8 +8,8 @@ http.createServer((req, res) => {
 
 function startBot() {
   const bot = mineflayer.createBot({
-    host: 'serverin_adi.aternos.me',
-    username: 'AFK_Bot_247',
+    host: 'balux1818.aternos.me',
+    username: 'player2317',
     version: false
   });
 
