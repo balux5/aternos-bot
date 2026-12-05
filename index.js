@@ -6,11 +6,21 @@ http.createServer((req, res) => {
   res.end();
 }).listen(process.env.PORT || 3000);
 
+let isConnecting = false;
+
 function startBot() {
+  if (isConnecting) return;
+  isConnecting = true;
+
   const bot = mineflayer.createBot({
-    host: 'balux1818.aternos.me',
-    username: 'player2317',
-    version: '26.2'
+    host: 'serverin_adi.aternos.me',
+    username: 'AFK_Bot_247',
+    version: '1.21.4' // Öz serverinin dəqiq versiyasını yaz
+  });
+
+  bot.on('login', () => {
+    isConnecting = false;
+    console.log('Servere daxil oldu!');
   });
 
   bot.on('spawn', () => {
@@ -21,11 +31,14 @@ function startBot() {
   });
 
   bot.on('end', () => {
-    setTimeout(startBot, 5000);
+    isConnecting = false;
+    console.log('Baglanti kesildi, 15 saniyeye yeniden yoxlanilir...');
+    setTimeout(startBot, 15000);
   });
 
   bot.on('error', (err) => {
-    console.log('Xeta:', err.message);
+    isConnecting = false;
+    console.log('Qoşulma xətası:', err.message);
   });
 }
 
