@@ -15,7 +15,7 @@ function startBot() {
   const bot = mineflayer.createBot({
     host: 'balux1818.aternos.me:53817',
     username: 'player4561',
-    version: '26.2' // Öz serverinin dəqiq versiyasını yaz
+    version: '26.2.0.95' // Öz serverinin dəqiq versiyasını yaz
   });
 
   bot.on('login', () => {
